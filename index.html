@@ -40,152 +40,6 @@
     </div>
   </div>
 
-  <!-- Декоративные iPhone по бокам (видны на экранах от 1600px) -->
-  <div class="side side--left" aria-hidden="true">
-    <svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" focusable="false">
-      <defs>
-        <linearGradient id="frameA" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#6B2532" />
-          <stop offset=".5" stop-color="#4D1821" />
-          <stop offset="1" stop-color="#2B0B11" />
-        </linearGradient>
-        <radialGradient id="wallA" cx=".5" cy=".18" r=".9">
-          <stop offset="0" stop-color="#E07A96" stop-opacity=".85" />
-          <stop offset=".55" stop-color="#3A222C" />
-          <stop offset="1" stop-color="#0D0C0E" />
-        </radialGradient>
-        <linearGradient id="glareA" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#fff" stop-opacity=".16" />
-          <stop offset=".4" stop-color="#fff" stop-opacity="0" />
-        </linearGradient>
-      </defs>
-      <g fill="#3E121A">
-        <rect x="1" y="120" width="5" height="34" rx="2.5" />
-        <rect x="1" y="170" width="5" height="56" rx="2.5" />
-        <rect x="1" y="236" width="5" height="56" rx="2.5" />
-        <rect x="294" y="190" width="5" height="84" rx="2.5" />
-        <rect x="294" y="430" width="5" height="48" rx="2.5" />
-      </g>
-      <rect class="hit" x="4" y="4" width="292" height="612" rx="58" fill="url(#frameA)" />
-      <rect x="10" y="10" width="280" height="600" rx="52" fill="#0D0C0E" />
-      <rect x="16" y="16" width="268" height="588" rx="46" fill="url(#wallA)" />
-      <rect x="16" y="16" width="268" height="588" rx="46" fill="url(#glareA)" />
-      <rect x="108" y="30" width="84" height="26" rx="13" fill="#000" />
-      <!-- Текст меняется при наведении: «Для неё» → «Купи ей айфон» -->
-      <text class="swap swap--a" x="150" y="108" text-anchor="middle" font-family="Manrope, Inter, sans-serif"
-        font-size="16" font-weight="600" fill="#F4C2D1">Для неё</text>
-      <text class="swap swap--b" x="150" y="110" text-anchor="middle" font-size="22" fill="#F5F5F7">Купи ей айфон</text>
-      <text x="150" y="168" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="68"
-        font-weight="700" fill="#F5F5F7">9:41</text>
-      <circle cx="56" cy="548" r="22" fill="#fff" fill-opacity=".12" />
-      <circle cx="244" cy="548" r="22" fill="#fff" fill-opacity=".12" />
-      <rect x="100" y="588" width="100" height="5" rx="2.5" fill="#F5F5F7" fill-opacity=".7" />
-    </svg>
-  </div>
-
-  <div class="side side--right" aria-hidden="true">
-    <svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" focusable="false">
-      <defs>
-        <linearGradient id="frameB" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#6B2532" />
-          <stop offset=".5" stop-color="#4D1821" />
-          <stop offset="1" stop-color="#2B0B11" />
-        </linearGradient>
-        <!-- Бордовый корпус и плато камер (#4D1821) -->
-        <linearGradient id="burgundyBody" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#5D1E29" />
-          <stop offset=".55" stop-color="#4D1821" />
-          <stop offset="1" stop-color="#381017" />
-        </linearGradient>
-        <linearGradient id="burgundyPlateau" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#581C27" />
-          <stop offset="1" stop-color="#46141D" />
-        </linearGradient>
-        <linearGradient id="ringB" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#763541" />
-          <stop offset="1" stop-color="#260A0F" />
-        </linearGradient>
-        <radialGradient id="lensB" cx=".38" cy=".33" r=".85">
-          <stop offset="0" stop-color="#343D52" />
-          <stop offset=".55" stop-color="#111218" />
-          <stop offset="1" stop-color="#060609" />
-        </radialGradient>
-        <linearGradient id="glareB" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#fff" stop-opacity=".14" />
-          <stop offset=".45" stop-color="#fff" stop-opacity="0" />
-        </linearGradient>
-        <clipPath id="backClipB">
-          <rect x="10" y="10" width="280" height="600" rx="52" />
-        </clipPath>
-        <!-- Диагональный повторяющийся текст под углом 45° -->
-        <pattern id="stampB" width="190" height="76" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-          <g class="stamp-text" font-size="19" fill="#fff" fill-opacity=".38">
-            <text x="0" y="26">Купи ей айфон</text>
-            <text x="95" y="64">Купи ей айфон</text>
-            <text x="-95" y="64">Купи ей айфон</text>
-          </g>
-        </pattern>
-      </defs>
-      <g fill="#3E121A">
-        <rect x="1" y="120" width="5" height="34" rx="2.5" />
-        <rect x="1" y="170" width="5" height="56" rx="2.5" />
-        <rect x="1" y="236" width="5" height="56" rx="2.5" />
-        <rect x="294" y="190" width="5" height="84" rx="2.5" />
-        <rect x="294" y="430" width="5" height="48" rx="2.5" />
-      </g>
-      <rect class="hit" x="4" y="4" width="292" height="612" rx="58" fill="url(#frameB)" />
-
-      <!-- Основная бордовая крышка (#4D1821) -->
-      <rect x="10" y="10" width="280" height="600" rx="52" fill="url(#burgundyBody)" />
-      <!-- Лёгкая матовая панель под камерами в тон крышке -->
-      <rect x="18" y="196" width="264" height="404" rx="40" fill="#4D1821" stroke="#fff" stroke-opacity=".04"
-        stroke-width="1" />
-
-      <!-- Широкое камерное плато на всю ширину крышки по референсу -->
-      <rect x="14" y="14" width="272" height="178" rx="46" fill="url(#burgundyPlateau)" stroke="#fff"
-        stroke-opacity=".08" stroke-width="1" />
-      <rect x="10" y="10" width="280" height="600" rx="52" fill="url(#glareB)" />
-
-      <!-- Узор «Купи ей айфон»: виден при наведении -->
-      <g class="stamp" clip-path="url(#backClipB)">
-        <rect x="0" y="0" width="300" height="620" fill="url(#stampB)" />
-      </g>
-
-      <!-- Три объектива (левая пара вертикально, третий правее и ниже центра) -->
-      <g stroke="#290B10" stroke-width="2.5">
-        <circle cx="64" cy="62" r="30" fill="url(#ringB)" />
-        <circle cx="64" cy="142" r="30" fill="url(#ringB)" />
-        <circle cx="132" cy="102" r="30" fill="url(#ringB)" />
-      </g>
-      <g fill="url(#lensB)">
-        <circle cx="64" cy="62" r="21.5" />
-        <circle cx="64" cy="142" r="21.5" />
-        <circle cx="132" cy="102" r="21.5" />
-      </g>
-      <g fill="#050508">
-        <circle cx="64" cy="62" r="10" />
-        <circle cx="64" cy="142" r="10" />
-        <circle cx="132" cy="102" r="10" />
-      </g>
-      <g fill="#fff" fill-opacity=".48">
-        <circle cx="56" cy="54" r="3.5" />
-        <circle cx="56" cy="134" r="3.5" />
-        <circle cx="124" cy="94" r="3.5" />
-      </g>
-
-      <!-- Вспышка, микрофон и LiDAR справа по референсу -->
-      <circle cx="244" cy="54" r="13" fill="#F2ECEE" stroke="#290B10" stroke-width="2" />
-      <circle cx="244" cy="96" r="3" fill="#24090E" />
-      <circle cx="244" cy="142" r="13" fill="#180A0D" stroke="#290B10" stroke-width="2.5" />
-      <circle cx="244" cy="142" r="5.5" fill="#32181E" fill-opacity=".75" />
-
-      <!-- Логотип Apple без круга -->
-      <path
-        d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"
-        transform="translate(120 360) scale(2.5)" fill="#6C2A35" fill-opacity=".85" />
-    </svg>
-  </div>
-
   <!-- Шапка -->
   <header class="header">
     <div class="container header__inner">
@@ -202,8 +56,13 @@
       </nav>
 
       <div class="header__actions">
-        <a class="header__address" href="https://yandex.ru/maps/?text=Apple%20Room%20Волгодонск" target="_blank"
-          rel="noopener">
+        <a class="header__address" aria-label="Как нас найти в Волгодонске"
+          href="https://yandex.ru/maps/?text=Apple%20Room%20Волгодонск" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
           <span>Волгодонск, как нас найти ↗</span>
         </a>
 
@@ -284,7 +143,7 @@
 
         <div class="hero__side">
           <div class="card hero__photo">
-            <img src="sources/Iphone.jpg" alt="Розовый iPhone в подарочной упаковке" width="800" height="900"
+            <img src="sources/iphone.jpg" alt="Розовый iPhone в подарочной упаковке" width="800" height="900"
               fetchpriority="high">
           </div>
 
@@ -307,6 +166,156 @@
 
       </div>
     </section>
+
+    <!-- Телефоны iPhone: на экранах от 1600px висят по бокам страницы,
+         на планшетах и смартфонах это декоративная полоса под первым экраном -->
+    <div class="phones" aria-hidden="true">
+      <div class="side side--left" aria-hidden="true">
+        <svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" focusable="false">
+          <defs>
+            <linearGradient id="frameA" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#6B2532" />
+              <stop offset=".5" stop-color="#4D1821" />
+              <stop offset="1" stop-color="#2B0B11" />
+            </linearGradient>
+            <radialGradient id="wallA" cx=".5" cy=".18" r=".9">
+              <stop offset="0" stop-color="#E07A96" stop-opacity=".85" />
+              <stop offset=".55" stop-color="#3A222C" />
+              <stop offset="1" stop-color="#0D0C0E" />
+            </radialGradient>
+            <linearGradient id="glareA" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".16" />
+              <stop offset=".4" stop-color="#fff" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <g fill="#3E121A">
+            <rect x="1" y="120" width="5" height="34" rx="2.5" />
+            <rect x="1" y="170" width="5" height="56" rx="2.5" />
+            <rect x="1" y="236" width="5" height="56" rx="2.5" />
+            <rect x="294" y="190" width="5" height="84" rx="2.5" />
+            <rect x="294" y="430" width="5" height="48" rx="2.5" />
+          </g>
+          <rect class="hit" x="4" y="4" width="292" height="612" rx="58" fill="url(#frameA)" />
+          <rect x="10" y="10" width="280" height="600" rx="52" fill="#0D0C0E" />
+          <rect x="16" y="16" width="268" height="588" rx="46" fill="url(#wallA)" />
+          <rect x="16" y="16" width="268" height="588" rx="46" fill="url(#glareA)" />
+          <rect x="108" y="30" width="84" height="26" rx="13" fill="#000" />
+          <!-- Текст меняется при наведении: «Для неё» → «Купи ей айфон» -->
+          <text class="swap swap--a" x="150" y="108" text-anchor="middle" font-family="Manrope, Inter, sans-serif"
+            font-size="16" font-weight="600" fill="#F4C2D1">Для неё</text>
+          <text class="swap swap--b" x="150" y="110" text-anchor="middle" font-size="22" fill="#F5F5F7">Купи ей
+            айфон</text>
+          <text x="150" y="168" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="68"
+            font-weight="700" fill="#F5F5F7">9:41</text>
+          <circle cx="56" cy="548" r="22" fill="#fff" fill-opacity=".12" />
+          <circle cx="244" cy="548" r="22" fill="#fff" fill-opacity=".12" />
+          <rect x="100" y="588" width="100" height="5" rx="2.5" fill="#F5F5F7" fill-opacity=".7" />
+        </svg>
+      </div>
+
+      <div class="side side--right" aria-hidden="true">
+        <svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" focusable="false">
+          <defs>
+            <linearGradient id="frameB" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#6B2532" />
+              <stop offset=".5" stop-color="#4D1821" />
+              <stop offset="1" stop-color="#2B0B11" />
+            </linearGradient>
+            <!-- Бордовый корпус и плато камер (#4D1821) -->
+            <linearGradient id="burgundyBody" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5D1E29" />
+              <stop offset=".55" stop-color="#4D1821" />
+              <stop offset="1" stop-color="#381017" />
+            </linearGradient>
+            <linearGradient id="burgundyPlateau" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#581C27" />
+              <stop offset="1" stop-color="#46141D" />
+            </linearGradient>
+            <linearGradient id="ringB" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#763541" />
+              <stop offset="1" stop-color="#260A0F" />
+            </linearGradient>
+            <radialGradient id="lensB" cx=".38" cy=".33" r=".85">
+              <stop offset="0" stop-color="#343D52" />
+              <stop offset=".55" stop-color="#111218" />
+              <stop offset="1" stop-color="#060609" />
+            </radialGradient>
+            <linearGradient id="glareB" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".14" />
+              <stop offset=".45" stop-color="#fff" stop-opacity="0" />
+            </linearGradient>
+            <clipPath id="backClipB">
+              <rect x="10" y="10" width="280" height="600" rx="52" />
+            </clipPath>
+            <!-- Диагональный повторяющийся текст под углом 45° -->
+            <pattern id="stampB" width="190" height="76" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <g class="stamp-text" font-size="19" fill="#fff" fill-opacity=".38">
+                <text x="0" y="26">Купи ей айфон</text>
+                <text x="95" y="64">Купи ей айфон</text>
+                <text x="-95" y="64">Купи ей айфон</text>
+              </g>
+            </pattern>
+          </defs>
+          <g fill="#3E121A">
+            <rect x="1" y="120" width="5" height="34" rx="2.5" />
+            <rect x="1" y="170" width="5" height="56" rx="2.5" />
+            <rect x="1" y="236" width="5" height="56" rx="2.5" />
+            <rect x="294" y="190" width="5" height="84" rx="2.5" />
+            <rect x="294" y="430" width="5" height="48" rx="2.5" />
+          </g>
+          <rect class="hit" x="4" y="4" width="292" height="612" rx="58" fill="url(#frameB)" />
+
+          <!-- Основная бордовая крышка (#4D1821) -->
+          <rect x="10" y="10" width="280" height="600" rx="52" fill="url(#burgundyBody)" />
+          <!-- Лёгкая матовая панель под камерами в тон крышке -->
+          <rect x="18" y="196" width="264" height="404" rx="40" fill="#4D1821" stroke="#fff" stroke-opacity=".04"
+            stroke-width="1" />
+
+          <!-- Широкое камерное плато на всю ширину крышки по референсу -->
+          <rect x="14" y="14" width="272" height="178" rx="46" fill="url(#burgundyPlateau)" stroke="#fff"
+            stroke-opacity=".08" stroke-width="1" />
+          <rect x="10" y="10" width="280" height="600" rx="52" fill="url(#glareB)" />
+
+          <!-- Узор «Купи ей айфон»: виден при наведении -->
+          <g class="stamp" clip-path="url(#backClipB)">
+            <rect x="0" y="0" width="300" height="620" fill="url(#stampB)" />
+          </g>
+
+          <!-- Три объектива (левая пара вертикально, третий правее и ниже центра) -->
+          <g stroke="#290B10" stroke-width="2.5">
+            <circle cx="64" cy="62" r="30" fill="url(#ringB)" />
+            <circle cx="64" cy="142" r="30" fill="url(#ringB)" />
+            <circle cx="132" cy="102" r="30" fill="url(#ringB)" />
+          </g>
+          <g fill="url(#lensB)">
+            <circle cx="64" cy="62" r="21.5" />
+            <circle cx="64" cy="142" r="21.5" />
+            <circle cx="132" cy="102" r="21.5" />
+          </g>
+          <g fill="#050508">
+            <circle cx="64" cy="62" r="10" />
+            <circle cx="64" cy="142" r="10" />
+            <circle cx="132" cy="102" r="10" />
+          </g>
+          <g fill="#fff" fill-opacity=".48">
+            <circle cx="56" cy="54" r="3.5" />
+            <circle cx="56" cy="134" r="3.5" />
+            <circle cx="124" cy="94" r="3.5" />
+          </g>
+
+          <!-- Вспышка, микрофон и LiDAR справа по референсу -->
+          <circle cx="244" cy="54" r="13" fill="#F2ECEE" stroke="#290B10" stroke-width="2" />
+          <circle cx="244" cy="96" r="3" fill="#24090E" />
+          <circle cx="244" cy="142" r="13" fill="#180A0D" stroke="#290B10" stroke-width="2.5" />
+          <circle cx="244" cy="142" r="5.5" fill="#32181E" fill-opacity=".75" />
+
+          <!-- Логотип Apple без круга -->
+          <path
+            d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"
+            transform="translate(120 360) scale(2.5)" fill="#6C2A35" fill-opacity=".85" />
+        </svg>
+      </div>
+    </div>
 
     <!-- О нас -->
     <section class="section" id="about">
@@ -470,9 +479,8 @@
           <article class="card gift">
             <div class="gift__body">
               <p class="gift__note">Хит подарков</p>
-              <h3 class="gift__title">iPhone 18 PRO MAX</h3>
+              <h3 class="gift__title">Смартфоны Apple iPhone</h3>
               <p class="gift__desc">В наличии все ходовые модели iPhone по самым выгодным условиям в Волгодонске</p>
-              <p class="gift__price">От 120 000 ₽</p>
             </div>
             <div class="gift__foot">
               <span class="pill">Скидка при оплате наличными</span>
@@ -514,7 +522,6 @@
                 <li>стайлеры</li>
                 <li>и прочая техника Dyson</li>
               </ul>
-              <p class="gift__price">от 42 990 ₽</p>
             </div>
             <div class="gift__foot">
               <span class="pill">Скидка при оплате наличными</span>
@@ -550,7 +557,6 @@
               <h3 class="gift__title">Apple Watch и AirPods</h3>
               <p class="gift__desc">Актуальные серии часов и наушников в наличии. Поможем подобрать размер ремешка и
                 модель</p>
-              <p class="gift__price">от 14 990 ₽</p>
             </div>
             <div class="gift__foot">
               <span class="pill">Скидка при оплате наличными</span>
@@ -587,7 +593,6 @@
               <p class="gift__note">Если боитесь не угадать с цветом</p>
               <h3 class="gift__title">Подарочные сертификаты Apple Room</h3>
               <p class="gift__desc">Действует на весь ассортимент, Trade-in и ремонт. Красиво упакуем и подпишем</p>
-              <p class="gift__price">от 5 000 ₽</p>
             </div>
             <div class="gift__foot">
               <div class="socials socials--sm" role="group" aria-label="Написать нам: подарочные сертификаты">
@@ -657,8 +662,8 @@
               </svg></a>
             <a class="social"
               href="https://wa.me/79990000000?text=Здравствуйте!%20Хочу%20оценить%20старый%20iPhone%20для%20Trade-in"
-              target="_blank" rel="noopener" aria-label="WhatsApp: оценка Trade-in"><svg viewBox="0 0 24 24"
-                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              target="_blank" rel="noopener" aria-label="WhatsApp: оценка Trade-in"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
                 <path
                   d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
@@ -793,8 +798,9 @@
             <p class="contact__text">г. Волгодонск, ул. Примерная, 1</p>
             <p class="contact__text">Или позвоните: <a class="contact__phone" href="tel:+79990000000">+7 (999)
                 000-00-00</a></p>
-            <a class="btn btn--accent btn--lg contact__btn" href="https://yandex.ru/maps/?text=Apple%20Room%20Волгодонск"
-              target="_blank" rel="noopener">Построить маршрут</a>
+            <a class="btn btn--accent btn--lg contact__btn"
+              href="https://yandex.ru/maps/?text=Apple%20Room%20Волгодонск" target="_blank" rel="noopener">Построить
+              маршрут</a>
           </article>
         </div>
       </div>
