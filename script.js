@@ -232,3 +232,29 @@
     window.setTimeout(hidePreloader, 3500);
   }
 })();
+
+/* Телефоны по бокам / под первым экраном: на сенсорных экранах нажатие заменяет наведение */
+(function () {
+  'use strict';
+
+  var hits = document.querySelectorAll('.side .hit');
+  if (!hits.length) return;
+
+  var timers = new WeakMap();
+
+  hits.forEach(function (hit) {
+    hit.addEventListener('click', function () {
+      var side = hit.closest('.side');
+      if (!side) return;
+
+      clearTimeout(timers.get(side));
+      side.classList.toggle('is-active');
+
+      if (side.classList.contains('is-active')) {
+        timers.set(side, setTimeout(function () {
+          side.classList.remove('is-active');
+        }, 3500));
+      }
+    });
+  });
+})();
