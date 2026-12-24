@@ -8,6 +8,9 @@
   <meta name="description"
     content="Оригинальная техника Apple в Волгодонске. Перенесем данные, наклеим защитное стекло и красиво упакуем iPhone в подарок.">
   <meta name="theme-color" content="#0D0C0E">
+  <meta name="format-detection" content="telephone=no">
+
+  <link rel="icon" href="sources/favicon.svg" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +20,6 @@
 
 <body>
 
-  <!-- Прелоадер при входе на сайт -->
   <div class="preloader" id="preloader" aria-hidden="true">
     <div class="preloader__inner">
       <div class="neon-sign">
@@ -40,11 +42,18 @@
     </div>
   </div>
 
-  <!-- Шапка -->
+  <noscript>
+    <style>
+      .preloader {
+        display: none !important;
+      }
+    </style>
+  </noscript>
+
   <header class="header">
     <div class="container header__inner">
       <a href="#" class="logo" aria-label="Apple Room — на главную">
-        <img src="sources/Logo.png" alt="Apple Room">
+        <span class="logo__fallback">Apple Room</span>
       </a>
 
       <nav class="header__nav" aria-label="Навигация в шапке">
@@ -67,7 +76,7 @@
         </a>
 
         <div class="header__socials" aria-label="Социальные сети">
-          <a class="header__social" href="https://instagram.com/your_username" target="_blank" rel="noopener"
+          <a class="header__social" href="https://www.instagram.com/apple_room100/" target="_blank" rel="noopener"
             aria-label="Instagram">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -76,7 +85,7 @@
               <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
             </svg>
           </a>
-          <a class="header__social" href="https://t.me/your_username" target="_blank" rel="noopener"
+          <a class="header__social" href="https://t.me/resellerapple" target="_blank" rel="noopener"
             aria-label="Telegram">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -84,7 +93,7 @@
               <path d="M21 3 9 13.5" />
             </svg>
           </a>
-          <a class="header__social" href="https://wa.me/79990000000" target="_blank" rel="noopener"
+          <a class="header__social" href="https://wa.me/message/SUZGEVZTTH2SA1" target="_blank" rel="noopener"
             aria-label="WhatsApp">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -105,7 +114,7 @@
         <div class="card hero__main">
           <span class="badge">Подарок, о котором она мечтает</span>
 
-          <h1 class="hero__title">Купи ей iPhone в&nbsp;Волгодонске</h1>
+          <h1 class="hero__title">Купи <span class="hero__accent">ей</span> iPhone в&nbsp;Волгодонске</h1>
 
           <p class="hero__text">
             Оригинальная техника Apple в наличии. Бесплатно перенесем данные со старого телефона, наклеим защитное
@@ -113,29 +122,32 @@
           </p>
 
           <div class="hero__actions">
-            <div class="socials" role="group" aria-label="Написать нам: подобрать модель">
-              <a class="social" href="https://instagram.com/your_username" target="_blank" rel="noopener"
-                aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="3" width="18" height="18" rx="5" />
-                  <circle cx="12" cy="12" r="4" />
-                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                </svg></a>
+            <a class="btn btn--accent btn--lg hero__cta"
+              href="https://wa.me/message/SUZGEVZTTH2SA1?text=Здравствуйте!%20Хочу%20подобрать%20iPhone%20в%20подарок"
+              target="_blank" rel="noopener">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              Написать в WhatsApp
+            </a>
+
+            <div class="socials socials--sm hero__socials" role="group" aria-label="Другие мессенджеры">
               <a class="social"
-                href="https://t.me/your_username?text=Здравствуйте!%20Хочу%20подобрать%20iPhone%20в%20подарок"
+                href="https://t.me/resellerapple?text=Здравствуйте!%20Хочу%20подобрать%20iPhone%20в%20подарок"
                 target="_blank" rel="noopener" aria-label="Telegram: подобрать модель"><svg viewBox="0 0 24 24"
                   fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                   aria-hidden="true">
                   <path d="m21 3-9.5 18-2.5-7.5L1.5 11 21 3z" />
                   <path d="M21 3 9 13.5" />
                 </svg></a>
-              <a class="social"
-                href="https://wa.me/79990000000?text=Здравствуйте!%20Хочу%20подобрать%20iPhone%20в%20подарок"
-                target="_blank" rel="noopener" aria-label="WhatsApp: подобрать модель"><svg viewBox="0 0 24 24"
-                  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path
-                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              <a class="social" href="https://www.instagram.com/apple_room100/" target="_blank" rel="noopener"
+                aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
                 </svg></a>
             </div>
           </div>
@@ -143,8 +155,9 @@
 
         <div class="hero__side">
           <div class="card hero__photo">
-            <img src="sources/Iphone.jpg" alt="Розовый iPhone в подарочной упаковке" width="800" height="900"
-              fetchpriority="high">
+            <img src="sources/Iphone.jpg" alt="Рассрочка на технику Apple в Волгодонске" width="800" height="900"
+              fetchpriority="high"
+              onerror="this.style.display='none'; this.parentNode.classList.add('is-placeholder');">
           </div>
 
           <div class="hero__minis">
@@ -167,8 +180,7 @@
       </div>
     </section>
 
-    <!-- Телефоны iPhone: на экранах от 1600px висят по бокам страницы,
-         на планшетах и смартфонах это декоративная полоса под первым экраном -->
+    <!-- Телефоны iPhone -->
     <div class="phones" aria-hidden="true">
       <div class="side side--left" aria-hidden="true">
         <svg viewBox="0 0 300 620" xmlns="http://www.w3.org/2000/svg" focusable="false">
@@ -200,7 +212,6 @@
           <rect x="16" y="16" width="268" height="588" rx="46" fill="url(#wallA)" />
           <rect x="16" y="16" width="268" height="588" rx="46" fill="url(#glareA)" />
           <rect x="108" y="30" width="84" height="26" rx="13" fill="#000" />
-          <!-- Текст меняется при наведении: «Для неё» → «Купи ей айфон» -->
           <text class="swap swap--a" x="150" y="108" text-anchor="middle" font-family="Manrope, Inter, sans-serif"
             font-size="16" font-weight="600" fill="#F4C2D1">Для неё</text>
           <text class="swap swap--b" x="150" y="110" text-anchor="middle" font-size="22" fill="#F5F5F7">Купи ей
@@ -221,7 +232,6 @@
               <stop offset=".5" stop-color="#4D1821" />
               <stop offset="1" stop-color="#2B0B11" />
             </linearGradient>
-            <!-- Бордовый корпус и плато камер (#4D1821) -->
             <linearGradient id="burgundyBody" x1="0" y1="0" x2="1" y2="1">
               <stop offset="0" stop-color="#5D1E29" />
               <stop offset=".55" stop-color="#4D1821" />
@@ -247,7 +257,6 @@
             <clipPath id="backClipB">
               <rect x="10" y="10" width="280" height="600" rx="52" />
             </clipPath>
-            <!-- Диагональный повторяющийся текст под углом 45° -->
             <pattern id="stampB" width="190" height="76" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
               <g class="stamp-text" font-size="19" fill="#fff" fill-opacity=".38">
                 <text x="0" y="26">Купи ей айфон</text>
@@ -264,24 +273,15 @@
             <rect x="294" y="430" width="5" height="48" rx="2.5" />
           </g>
           <rect class="hit" x="4" y="4" width="292" height="612" rx="58" fill="url(#frameB)" />
-
-          <!-- Основная бордовая крышка (#4D1821) -->
           <rect x="10" y="10" width="280" height="600" rx="52" fill="url(#burgundyBody)" />
-          <!-- Лёгкая матовая панель под камерами в тон крышке -->
           <rect x="18" y="196" width="264" height="404" rx="40" fill="#4D1821" stroke="#fff" stroke-opacity=".04"
             stroke-width="1" />
-
-          <!-- Широкое камерное плато на всю ширину крышки по референсу -->
           <rect x="14" y="14" width="272" height="178" rx="46" fill="url(#burgundyPlateau)" stroke="#fff"
             stroke-opacity=".08" stroke-width="1" />
           <rect x="10" y="10" width="280" height="600" rx="52" fill="url(#glareB)" />
-
-          <!-- Узор «Купи ей айфон»: виден при наведении -->
           <g class="stamp" clip-path="url(#backClipB)">
             <rect x="0" y="0" width="300" height="620" fill="url(#stampB)" />
           </g>
-
-          <!-- Три объектива (левая пара вертикально, третий правее и ниже центра) -->
           <g stroke="#290B10" stroke-width="2.5">
             <circle cx="64" cy="62" r="30" fill="url(#ringB)" />
             <circle cx="64" cy="142" r="30" fill="url(#ringB)" />
@@ -302,14 +302,10 @@
             <circle cx="56" cy="134" r="3.5" />
             <circle cx="124" cy="94" r="3.5" />
           </g>
-
-          <!-- Вспышка, микрофон и LiDAR справа по референсу -->
           <circle cx="244" cy="54" r="13" fill="#F2ECEE" stroke="#290B10" stroke-width="2" />
           <circle cx="244" cy="96" r="3" fill="#24090E" />
           <circle cx="244" cy="142" r="13" fill="#180A0D" stroke="#290B10" stroke-width="2.5" />
           <circle cx="244" cy="142" r="5.5" fill="#32181E" fill-opacity=".75" />
-
-          <!-- Логотип Apple без круга -->
           <path
             d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"
             transform="translate(120 360) scale(2.5)" fill="#6C2A35" fill-opacity=".85" />
@@ -325,19 +321,36 @@
           aria-label="Фотографии магазина Apple Room">
           <div class="slider__track" tabindex="0">
             <figure class="slider__slide">
-              <img src="sources/about-1.jpg" alt="Магазин Apple Room в Волгодонске, фото 1" width="800" height="600">
+              <svg class="ph ph--shop" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"
+                xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото магазина, 1">
+                <rect width="400" height="300" fill="#261E22" />
+                <text x="200" y="156" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                  font-weight="600" fill="#9A959E">Фото магазина</text>
+              </svg>
             </figure>
             <figure class="slider__slide">
-              <img src="sources/about-2.jpg" alt="Магазин Apple Room в Волгодонске, фото 2" width="800" height="600"
-                loading="lazy">
+              <svg class="ph ph--shop" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"
+                xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото магазина, 2">
+                <rect width="400" height="300" fill="#261E22" />
+                <text x="200" y="156" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                  font-weight="600" fill="#9A959E">Фото магазина</text>
+              </svg>
             </figure>
             <figure class="slider__slide">
-              <img src="sources/about-3.jpg" alt="Магазин Apple Room в Волгодонске, фото 3" width="800" height="600"
-                loading="lazy">
+              <svg class="ph ph--shop" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"
+                xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото магазина, 3">
+                <rect width="400" height="300" fill="#261E22" />
+                <text x="200" y="156" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                  font-weight="600" fill="#9A959E">Фото магазина</text>
+              </svg>
             </figure>
             <figure class="slider__slide">
-              <img src="sources/about-4.jpg" alt="Магазин Apple Room в Волгодонске, фото 4" width="800" height="600"
-                loading="lazy">
+              <svg class="ph ph--shop" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"
+                xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото магазина, 4">
+                <rect width="400" height="300" fill="#261E22" />
+                <text x="200" y="156" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                  font-weight="600" fill="#9A959E">Фото магазина</text>
+              </svg>
             </figure>
           </div>
 
@@ -377,7 +390,7 @@
       </div>
     </section>
 
-    <!-- Отзывы -->
+    <!-- Отзывы: нейтральные заглушки -->
     <section class="section" id="reviews">
       <div class="container">
         <div class="section__head section__head--row">
@@ -385,7 +398,7 @@
             <h2 class="section__title">Отзывы</h2>
             <p class="section__lead">Что говорят о нас покупатели из Волгодонска.</p>
           </div>
-          <a class="more-link" href="https://instagram.com/your_username" target="_blank" rel="noopener">
+          <a class="more-link" href="https://www.instagram.com/apple_room100/" target="_blank" rel="noopener">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="5" />
@@ -405,44 +418,104 @@
           <div class="slider__stage">
             <div class="slider__track" tabindex="0">
               <figure class="slider__slide">
-                <img src="sources/review-1.jpg" alt="Отзыв покупателя Apple Room, фото 1" width="600" height="800"
-                  loading="lazy">
+                <svg class="ph ph--review" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото отзыва покупателя, 1">
+                  <rect width="300" height="400" fill="#261E22" />
+                  <rect x="24" y="24" width="252" height="352" rx="16" fill="#18161A" stroke="#3A222C"
+                    stroke-width="1.5" />
+                  <text x="150" y="204" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                    font-weight="600" fill="#9A959E">Фото отзыва</text>
+                </svg>
               </figure>
               <figure class="slider__slide">
-                <img src="sources/review-2.jpg" alt="Отзыв покупателя Apple Room, фото 2" width="600" height="800"
-                  loading="lazy">
+                <svg class="ph ph--review" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото отзыва покупателя, 2">
+                  <rect width="300" height="400" fill="#261E22" />
+                  <rect x="24" y="24" width="252" height="352" rx="16" fill="#18161A" stroke="#3A222C"
+                    stroke-width="1.5" />
+                  <text x="150" y="204" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                    font-weight="600" fill="#9A959E">Фото отзыва</text>
+                </svg>
               </figure>
               <figure class="slider__slide">
-                <img src="sources/review-3.jpg" alt="Отзыв покупателя Apple Room, фото 3" width="600" height="800"
-                  loading="lazy">
+                <svg class="ph ph--review" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото отзыва покупателя, 3">
+                  <rect width="300" height="400" fill="#261E22" />
+                  <rect x="24" y="24" width="252" height="352" rx="16" fill="#18161A" stroke="#3A222C"
+                    stroke-width="1.5" />
+                  <text x="150" y="204" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                    font-weight="600" fill="#9A959E">Фото отзыва</text>
+                </svg>
               </figure>
               <figure class="slider__slide">
-                <img src="sources/review-4.jpg" alt="Отзыв покупателя Apple Room, фото 4" width="600" height="800"
-                  loading="lazy">
+                <svg class="ph ph--review" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото отзыва покупателя, 4">
+                  <rect width="300" height="400" fill="#261E22" />
+                  <rect x="24" y="24" width="252" height="352" rx="16" fill="#18161A" stroke="#3A222C"
+                    stroke-width="1.5" />
+                  <text x="150" y="204" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                    font-weight="600" fill="#9A959E">Фото отзыва</text>
+                </svg>
               </figure>
               <figure class="slider__slide">
-                <img src="sources/review-5.jpg" alt="Отзыв покупателя Apple Room, фото 5" width="600" height="800"
-                  loading="lazy">
+                <svg class="ph ph--review" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото отзыва покупателя, 5">
+                  <rect width="300" height="400" fill="#261E22" />
+                  <rect x="24" y="24" width="252" height="352" rx="16" fill="#18161A" stroke="#3A222C"
+                    stroke-width="1.5" />
+                  <text x="150" y="204" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                    font-weight="600" fill="#9A959E">Фото отзыва</text>
+                </svg>
               </figure>
               <figure class="slider__slide">
-                <img src="sources/review-6.jpg" alt="Отзыв покупателя Apple Room, фото 6" width="600" height="800"
-                  loading="lazy">
+                <svg class="ph ph--review" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото отзыва покупателя, 6">
+                  <rect width="300" height="400" fill="#261E22" />
+                  <rect x="24" y="24" width="252" height="352" rx="16" fill="#18161A" stroke="#3A222C"
+                    stroke-width="1.5" />
+                  <text x="150" y="204" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                    font-weight="600" fill="#9A959E">Фото отзыва</text>
+                </svg>
               </figure>
               <figure class="slider__slide">
-                <img src="sources/review-7.jpg" alt="Отзыв покупателя Apple Room, фото 7" width="600" height="800"
-                  loading="lazy">
+                <svg class="ph ph--review" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото отзыва покупателя, 7">
+                  <rect width="300" height="400" fill="#261E22" />
+                  <rect x="24" y="24" width="252" height="352" rx="16" fill="#18161A" stroke="#3A222C"
+                    stroke-width="1.5" />
+                  <text x="150" y="204" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                    font-weight="600" fill="#9A959E">Фото отзыва</text>
+                </svg>
               </figure>
               <figure class="slider__slide">
-                <img src="sources/review-8.jpg" alt="Отзыв покупателя Apple Room, фото 8" width="600" height="800"
-                  loading="lazy">
+                <svg class="ph ph--review" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото отзыва покупателя, 8">
+                  <rect width="300" height="400" fill="#261E22" />
+                  <rect x="24" y="24" width="252" height="352" rx="16" fill="#18161A" stroke="#3A222C"
+                    stroke-width="1.5" />
+                  <text x="150" y="204" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                    font-weight="600" fill="#9A959E">Фото отзыва</text>
+                </svg>
               </figure>
               <figure class="slider__slide">
-                <img src="sources/review-9.jpg" alt="Отзыв покупателя Apple Room, фото 9" width="600" height="800"
-                  loading="lazy">
+                <svg class="ph ph--review" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото отзыва покупателя, 9">
+                  <rect width="300" height="400" fill="#261E22" />
+                  <rect x="24" y="24" width="252" height="352" rx="16" fill="#18161A" stroke="#3A222C"
+                    stroke-width="1.5" />
+                  <text x="150" y="204" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                    font-weight="600" fill="#9A959E">Фото отзыва</text>
+                </svg>
               </figure>
               <figure class="slider__slide">
-                <img src="sources/review-10.jpg" alt="Отзыв покупателя Apple Room, фото 10" width="600" height="800"
-                  loading="lazy">
+                <svg class="ph ph--review" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото отзыва покупателя, 10">
+                  <rect width="300" height="400" fill="#261E22" />
+                  <rect x="24" y="24" width="252" height="352" rx="16" fill="#18161A" stroke="#3A222C"
+                    stroke-width="1.5" />
+                  <text x="150" y="204" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14"
+                    font-weight="600" fill="#9A959E">Фото отзыва</text>
+                </svg>
               </figure>
             </div>
 
@@ -465,7 +538,7 @@
       </div>
     </section>
 
-    <!-- Что подарить -->
+    <!-- Каталог: по одной готовой карточке-картинке на позицию -->
     <section class="section" id="catalog">
       <div class="container">
         <div class="section__head">
@@ -477,149 +550,67 @@
         <div class="gifts__grid">
 
           <article class="card gift">
-            <div class="gift__body">
-              <p class="gift__note">Хит подарков</p>
-              <h3 class="gift__title">Смартфоны Apple iPhone</h3>
-              <p class="gift__desc">В наличии все ходовые модели iPhone по самым выгодным условиям в Волгодонске</p>
+            <h3 class="gift__title">Смартфоны Apple iPhone</h3>
+
+            <div class="gift__media" data-label="Карточка цен">
+              <img src="sources/catalog/iphone-price.jpeg" alt="Прайс-лист Apple iPhone" width="1000" height="1250"
+                loading="lazy" onerror="this.style.display='none'; this.parentNode.classList.add('is-placeholder');">
             </div>
+
             <div class="gift__foot">
               <span class="pill">Скидка при оплате наличными</span>
-              <div class="socials socials--sm" role="group" aria-label="Написать нам: наличие iPhone">
-                <a class="social" href="https://instagram.com/your_username" target="_blank" rel="noopener"
-                  aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="3" width="18" height="18" rx="5" />
-                    <circle cx="12" cy="12" r="4" />
-                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                  </svg></a>
-                <a class="social"
-                  href="https://t.me/your_username?text=Здравствуйте!%20Уточните%20наличие%20iPhone%2016%20/%2015"
-                  target="_blank" rel="noopener" aria-label="Telegram: наличие iPhone"><svg viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    aria-hidden="true">
-                    <path d="m21 3-9.5 18-2.5-7.5L1.5 11 21 3z" />
-                    <path d="M21 3 9 13.5" />
-                  </svg></a>
-                <a class="social"
-                  href="https://wa.me/79990000000?text=Здравствуйте!%20Уточните%20наличие%20iPhone%2016%20/%2015"
-                  target="_blank" rel="noopener" aria-label="WhatsApp: наличие iPhone"><svg viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    aria-hidden="true">
-                    <path
-                      d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                  </svg></a>
-              </div>
+              <a class="cta-link"
+                href="https://wa.me/message/SUZGEVZTTH2SA1?text=Здравствуйте!%20Уточните%20наличие%20iPhone%2016%20/%2015"
+                target="_blank" rel="noopener">Уточнить наличие →</a>
             </div>
           </article>
 
           <article class="card gift">
-            <div class="gift__body">
-              <p class="gift__note">Мечта каждой девушки</p>
-              <h3 class="gift__title">Техника Dyson</h3>
-              <ul class="gift__list">
-                <li>Фены</li>
-                <li>пылесосы</li>
-                <li>стайлеры</li>
-                <li>и прочая техника Dyson</li>
-              </ul>
+            <h3 class="gift__title">Техника Dyson</h3>
+
+            <div class="gift__media" data-label="Карточка цен">
+              <img src="sources/catalog/dyson-price.jpg" alt="Прайс-лист Dyson" width="1000" height="1250"
+                loading="lazy" onerror="this.style.display='none'; this.parentNode.classList.add('is-placeholder');">
             </div>
+
             <div class="gift__foot">
               <span class="pill">Скидка при оплате наличными</span>
-              <div class="socials socials--sm" role="group" aria-label="Написать нам: наличие Dyson">
-                <a class="social" href="https://instagram.com/your_username" target="_blank" rel="noopener"
-                  aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="3" width="18" height="18" rx="5" />
-                    <circle cx="12" cy="12" r="4" />
-                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                  </svg></a>
-                <a class="social" href="https://t.me/your_username?text=Здравствуйте!%20Уточните%20наличие%20Dyson"
-                  target="_blank" rel="noopener" aria-label="Telegram: наличие Dyson"><svg viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    aria-hidden="true">
-                    <path d="m21 3-9.5 18-2.5-7.5L1.5 11 21 3z" />
-                    <path d="M21 3 9 13.5" />
-                  </svg></a>
-                <a class="social" href="https://wa.me/79990000000?text=Здравствуйте!%20Уточните%20наличие%20Dyson"
-                  target="_blank" rel="noopener" aria-label="WhatsApp: наличие Dyson"><svg viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    aria-hidden="true">
-                    <path
-                      d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                  </svg></a>
-              </div>
+              <a class="cta-link"
+                href="https://wa.me/message/SUZGEVZTTH2SA1?text=Здравствуйте!%20Уточните%20наличие%20Dyson"
+                target="_blank" rel="noopener">Уточнить наличие →</a>
             </div>
           </article>
 
           <article class="card gift">
-            <div class="gift__body">
-              <p class="gift__note">Идеальное дополнение</p>
-              <h3 class="gift__title">Apple Watch и AirPods</h3>
-              <p class="gift__desc">Актуальные серии часов и наушников в наличии. Поможем подобрать размер ремешка и
-                модель</p>
+            <h3 class="gift__title">Apple Watch и AirPods</h3>
+
+            <div class="gift__media" data-label="Карточка цен">
+              <img src="sources/catalog/watch-price.jpg" alt="Прайс-лист Apple Watch и AirPods" width="1000"
+                height="1250" loading="lazy"
+                onerror="this.style.display='none'; this.parentNode.classList.add('is-placeholder');">
             </div>
+
             <div class="gift__foot">
               <span class="pill">Скидка при оплате наличными</span>
-              <div class="socials socials--sm" role="group" aria-label="Написать нам: наличие Apple Watch и AirPods">
-                <a class="social" href="https://instagram.com/your_username" target="_blank" rel="noopener"
-                  aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="3" width="18" height="18" rx="5" />
-                    <circle cx="12" cy="12" r="4" />
-                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                  </svg></a>
-                <a class="social"
-                  href="https://t.me/your_username?text=Здравствуйте!%20Уточните%20наличие%20Apple%20Watch%20и%20AirPods"
-                  target="_blank" rel="noopener" aria-label="Telegram: наличие Apple Watch и AirPods"><svg
-                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" aria-hidden="true">
-                    <path d="m21 3-9.5 18-2.5-7.5L1.5 11 21 3z" />
-                    <path d="M21 3 9 13.5" />
-                  </svg></a>
-                <a class="social"
-                  href="https://wa.me/79990000000?text=Здравствуйте!%20Уточните%20наличие%20Apple%20Watch%20и%20AirPods"
-                  target="_blank" rel="noopener" aria-label="WhatsApp: наличие Apple Watch и AirPods"><svg
-                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" aria-hidden="true">
-                    <path
-                      d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                  </svg></a>
-              </div>
+              <a class="cta-link"
+                href="https://wa.me/message/SUZGEVZTTH2SA1?text=Здравствуйте!%20Уточните%20наличие%20Apple%20Watch%20и%20AirPods"
+                target="_blank" rel="noopener">Уточнить наличие →</a>
             </div>
           </article>
 
           <article class="card gift">
-            <div class="gift__body">
-              <p class="gift__note">Если боитесь не угадать с цветом</p>
-              <h3 class="gift__title">Подарочные сертификаты Apple Room</h3>
-              <p class="gift__desc">Действует на весь ассортимент, Trade-in и ремонт. Красиво упакуем и подпишем</p>
+            <h3 class="gift__title">Подарочные сертификаты Apple Room</h3>
+
+            <div class="gift__media" data-label="Карточка цен">
+              <img src="sources/catalog/certificates-price.jpg" alt="Прайс-лист подарочных сертификатов" width="1000"
+                height="1250" loading="lazy"
+                onerror="this.style.display='none'; this.parentNode.classList.add('is-placeholder');">
             </div>
+
             <div class="gift__foot">
-              <div class="socials socials--sm" role="group" aria-label="Написать нам: подарочные сертификаты">
-                <a class="social" href="https://instagram.com/your_username" target="_blank" rel="noopener"
-                  aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="3" width="18" height="18" rx="5" />
-                    <circle cx="12" cy="12" r="4" />
-                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                  </svg></a>
-                <a class="social"
-                  href="https://t.me/your_username?text=Здравствуйте!%20Уточните%20наличие%20подарочных%20сертификатов"
-                  target="_blank" rel="noopener" aria-label="Telegram: подарочные сертификаты"><svg viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    aria-hidden="true">
-                    <path d="m21 3-9.5 18-2.5-7.5L1.5 11 21 3z" />
-                    <path d="M21 3 9 13.5" />
-                  </svg></a>
-                <a class="social"
-                  href="https://wa.me/79990000000?text=Здравствуйте!%20Уточните%20наличие%20подарочных%20сертификатов"
-                  target="_blank" rel="noopener" aria-label="WhatsApp: подарочные сертификаты"><svg viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    aria-hidden="true">
-                    <path
-                      d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                  </svg></a>
-              </div>
+              <a class="cta-link"
+                href="https://wa.me/message/SUZGEVZTTH2SA1?text=Здравствуйте!%20Уточните%20наличие%20подарочных%20сертификатов"
+                target="_blank" rel="noopener">Уточнить наличие →</a>
             </div>
           </article>
 
@@ -644,36 +635,14 @@
             <p class="tradein__text">* Реальная цена при оплате может измениться, если указанные вами данные были
               некорректными.</p>
           </div>
-          <div class="socials" role="group" aria-label="Написать нам: оценка Trade-in">
-            <a class="social" href="https://instagram.com/your_username" target="_blank" rel="noopener"
-              aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="3" width="18" height="18" rx="5" />
-                <circle cx="12" cy="12" r="4" />
-                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-              </svg></a>
-            <a class="social"
-              href="https://t.me/your_username?text=Здравствуйте!%20Хочу%20оценить%20старый%20iPhone%20для%20Trade-in"
-              target="_blank" rel="noopener" aria-label="Telegram: оценка Trade-in"><svg viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="m21 3-9.5 18-2.5-7.5L1.5 11 21 3z" />
-                <path d="M21 3 9 13.5" />
-              </svg></a>
-            <a class="social"
-              href="https://wa.me/79990000000?text=Здравствуйте!%20Хочу%20оценить%20старый%20iPhone%20для%20Trade-in"
-              target="_blank" rel="noopener" aria-label="WhatsApp: оценка Trade-in"><svg viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path
-                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-              </svg></a>
-          </div>
+          <a class="btn btn--accent btn--lg tradein__cta"
+            href="https://wa.me/message/SUZGEVZTTH2SA1?text=Здравствуйте!%20Хочу%20оценить%20старый%20iPhone%20для%20Trade-in"
+            target="_blank" rel="noopener">Оценить Trade-in</a>
         </div>
       </div>
     </section>
 
-    <!-- Рассрочка и Ремонт -->
+    <!-- Рассрочка и Ремонт: без картинок -->
     <section class="section" id="service">
       <div class="container">
         <div class="section__head">
@@ -689,32 +658,12 @@
               устройство в день обращения. Подберём комфортный срок и комфортный ежемесячный платёж.</p>
             <ul class="gift__list">
               <li>Рассмотрение заявки за несколько минут</li>
-              <li>Доступно для iPhone, Dyson, Watch и AirPods</li>
+              <li>Доступно для всего ассортимента</li>
               <li>Можно совместить с Trade-in</li>
             </ul>
-            <div class="socials socials--sm service-card__link" role="group" aria-label="Написать нам: рассрочка">
-              <a class="social" href="https://instagram.com/your_username" target="_blank" rel="noopener"
-                aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="3" width="18" height="18" rx="5" />
-                  <circle cx="12" cy="12" r="4" />
-                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                </svg></a>
-              <a class="social" href="https://t.me/your_username?text=Здравствуйте!%20Подскажите%20условия%20рассрочки"
-                target="_blank" rel="noopener" aria-label="Telegram: рассрочка"><svg viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="m21 3-9.5 18-2.5-7.5L1.5 11 21 3z" />
-                  <path d="M21 3 9 13.5" />
-                </svg></a>
-              <a class="social" href="https://wa.me/79990000000?text=Здравствуйте!%20Подскажите%20условия%20рассрочки"
-                target="_blank" rel="noopener" aria-label="WhatsApp: рассрочка"><svg viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path
-                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                </svg></a>
-            </div>
+            <a class="cta-link service-card__link"
+              href="https://wa.me/message/SUZGEVZTTH2SA1?text=Здравствуйте!%20Подскажите%20условия%20рассрочки"
+              target="_blank" rel="noopener">Задать вопрос →</a>
           </article>
 
           <article class="card service-card">
@@ -727,32 +676,9 @@
               <li>Чистка после влаги и восстановление разъёмов</li>
               <li>Проверка всех модулей до выдачи</li>
             </ul>
-            <div class="socials socials--sm service-card__link" role="group"
-              aria-label="Написать нам: диагностика и ремонт">
-              <a class="social" href="https://instagram.com/your_username" target="_blank" rel="noopener"
-                aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="3" width="18" height="18" rx="5" />
-                  <circle cx="12" cy="12" r="4" />
-                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                </svg></a>
-              <a class="social"
-                href="https://t.me/your_username?text=Здравствуйте!%20Нужна%20диагностика%20или%20ремонт%20устройства"
-                target="_blank" rel="noopener" aria-label="Telegram: диагностика и ремонт"><svg viewBox="0 0 24 24"
-                  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="m21 3-9.5 18-2.5-7.5L1.5 11 21 3z" />
-                  <path d="M21 3 9 13.5" />
-                </svg></a>
-              <a class="social"
-                href="https://wa.me/79990000000?text=Здравствуйте!%20Нужна%20диагностика%20или%20ремонт%20устройства"
-                target="_blank" rel="noopener" aria-label="WhatsApp: диагностика и ремонт"><svg viewBox="0 0 24 24"
-                  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path
-                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                </svg></a>
-            </div>
+            <a class="cta-link service-card__link"
+              href="https://wa.me/message/SUZGEVZTTH2SA1?text=Здравствуйте!%20Нужна%20диагностика%20или%20ремонт%20устройства"
+              target="_blank" rel="noopener">Задать вопрос →</a>
           </article>
         </div>
       </div>
@@ -770,26 +696,32 @@
             <h3 class="contact__title">Свяжитесь с нами в социальных сетях</h3>
             <p class="contact__text">Подберем модель и цвет, проверим наличие и ответим на любые вопросы. Удобнее всего
               написать нам сообщение.</p>
-            <div class="socials contact__btn" role="group" aria-label="Написать нам в социальных сетях">
-              <a class="social" href="https://instagram.com/your_username" target="_blank" rel="noopener"
-                aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="3" width="18" height="18" rx="5" />
-                  <circle cx="12" cy="12" r="4" />
-                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                </svg></a>
-              <a class="social" href="https://t.me/your_username" target="_blank" rel="noopener"
-                aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="m21 3-9.5 18-2.5-7.5L1.5 11 21 3z" />
-                  <path d="M21 3 9 13.5" />
-                </svg></a>
-              <a class="social" href="https://wa.me/79990000000" target="_blank" rel="noopener"
-                aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            <div class="contact__cta" role="group" aria-label="Написать нам в социальных сетях">
+              <a class="btn btn--accent btn--lg"
+                href="https://wa.me/message/SUZGEVZTTH2SA1?text=Здравствуйте!%20Хочу%20подобрать%20iPhone%20в%20подарок"
+                target="_blank" rel="noopener">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path
                     d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                </svg></a>
+                </svg>
+                Написать в WhatsApp
+              </a>
+              <div class="socials socials--sm" role="group" aria-label="Другие мессенджеры">
+                <a class="social" href="https://t.me/resellerapple" target="_blank" rel="noopener"
+                  aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m21 3-9.5 18-2.5-7.5L1.5 11 21 3z" />
+                    <path d="M21 3 9 13.5" />
+                  </svg></a>
+                <a class="social" href="https://www.instagram.com/apple_room100/" target="_blank" rel="noopener"
+                  aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                  </svg></a>
+              </div>
             </div>
           </article>
 
