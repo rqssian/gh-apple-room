@@ -7,7 +7,7 @@
   font-display: swap;
 }
 
-/* ===== Переменные (тёмная тема: графит + Rose Gold) ===== */
+/* ===== Переменные ===== */
 :root {
   color-scheme: dark;
 
@@ -19,15 +19,14 @@
   --accent: #E07A96;
   --accent-hover: #CC6481;
   --accent-soft: #F4C2D1;
-  --accent-muted: #C96A85; /* приглушённый розовый для крупного блока */
+  --accent-muted: #C96A85;
   --on-accent: #0D0C0E;
-  /* тёмный текст на розовом: контраст около 6.8:1, у белого около 2.9:1 */
   --border: rgba(244, 194, 209, .12);
 
   --radius: 24px;
   --radius-sm: 16px;
   --header-h: 68px;
-  --logo-h: 145px; /* высота логотипа в шапке: на планшетах и телефонах меньше, см. конец файла */
+  --logo-h: 145px;
   --gap: 16px;
   --container: 1200px;
 
@@ -46,7 +45,7 @@ html {
   scroll-behavior: smooth;
 }
 
-/* ===== Прелоадер при входе на сайт ===== */
+/* ===== Прелоадер ===== */
 .preloader {
   position: fixed;
   inset: 0;
@@ -125,12 +124,8 @@ html {
 }
 
 @keyframes neon-pop {
-  0% {
-    transform: scale(.94);
-  }
-  100% {
-    transform: scale(1);
-  }
+  0% { transform: scale(.94); }
+  100% { transform: scale(1); }
 }
 
 @keyframes neon-flicker {
@@ -143,14 +138,8 @@ html {
 }
 
 @keyframes neon-heart-in {
-  0% {
-    opacity: 0;
-    transform: scale(.88);
-  }
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
+  0% { opacity: 0; transform: scale(.88); }
+  100% { opacity: 1; transform: scale(1); }
 }
 
 body {
@@ -249,15 +238,6 @@ header .container {
   background: var(--accent-hover);
 }
 
-.btn--light {
-  background: var(--accent-bg);
-  color: var(--text);
-}
-
-.btn--light:hover {
-  background: #30252A;
-}
-
 .btn--sm {
   padding: 10px 18px;
   font-size: 14px;
@@ -295,6 +275,7 @@ header .container {
   font-size: 20px;
   font-weight: 800;
   letter-spacing: -0.02em;
+  overflow: hidden;
 }
 
 .header__nav {
@@ -415,6 +396,17 @@ header .container {
   max-width: 12ch;
 }
 
+.hero__accent {
+  font-family: "Czizh Wing", var(--font);
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 1.18em;
+  line-height: .9;
+  letter-spacing: 0;
+  display: inline-block;
+  transform: translateY(.04em);
+}
+
 .hero__text {
   max-width: 46ch;
   font-size: 18px;
@@ -425,8 +417,17 @@ header .container {
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 12px;
   margin-top: 8px;
+}
+
+.hero__cta {
+  flex: 0 0 auto;
+}
+
+.hero__socials {
+  margin-left: 4px;
 }
 
 /* Правая колонка */
@@ -444,11 +445,11 @@ header .container {
 }
 
 .hero__photo img {
-  position: absolute; /* возвращаем абсолют, чтобы картинка не распирала высоту блока */
+  position: absolute;
   top: 0;
   bottom: 0;
   left: 50%;
-  transform: translateX(-50%); /* центрируем картинку ровно по горизонтали */
+  transform: translateX(-50%);
   width: auto;
   height: 100%;
   max-width: none;
@@ -457,6 +458,20 @@ header .container {
   mask-image: linear-gradient(to right, transparent 0%, black 15%, black 85%, transparent 100%);
 }
 
+.hero__photo.is-placeholder::before {
+  content: "Фото товара";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  color: var(--text-2);
+  background:
+    radial-gradient(circle at 50% 35%, rgba(224, 122, 150, .12), transparent 60%),
+    linear-gradient(160deg, var(--accent-bg), var(--card));
+}
 
 .hero__minis {
   display: grid;
@@ -481,19 +496,13 @@ header .container {
   color: var(--accent);
 }
 
-.mini__title {
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.25;
-}
-
 .mini__text {
   margin-top: 2px;
   font-size: 14px;
   color: var(--text-2);
 }
 
-/* ===== Якоря и подсветка выбранного раздела при клике ===== */
+/* ===== Якоря и подсветка ===== */
 section[id] {
   scroll-margin-top: 90px;
 }
@@ -536,7 +545,7 @@ section[id] {
   color: var(--text-2);
 }
 
-/* ===== Каталог (Что подарить) ===== */
+/* ===== Каталог ===== */
 .gifts__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -546,10 +555,9 @@ section[id] {
 .gift {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 24px;
-  min-height: 320px;
-  padding: 32px;
+  align-items: stretch;
+  gap: 20px;
+  padding: 28px;
 }
 
 .gift__list {
@@ -561,20 +569,6 @@ section[id] {
   color: var(--text-2);
 }
 
-.gift__icon {
-  display: grid;
-  place-items: center;
-  width: 56px;
-  height: 56px;
-  border-radius: 18px;
-  background: var(--accent-bg);
-  color: var(--accent);
-}
-
-.gift__body {
-  flex: 1;
-}
-
 .gift__note {
   font-size: 14px;
   font-weight: 600;
@@ -582,24 +576,39 @@ section[id] {
 }
 
 .gift__title {
-  margin-top: 6px;
   font-size: clamp(22px, 2.4vw, 28px);
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.02em;
 }
 
-.gift__desc {
-  margin-top: 8px;
-  font-size: 15px;
-  color: var(--text-2);
+.gift__media {
+  position: relative;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--card);
+  isolation: isolate;
 }
 
-.gift__price {
-  margin-top: 10px;
-  font-size: 18px;
+.gift__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: lighten;
+}
+
+.gift__media.is-placeholder {
+  aspect-ratio: 4 / 5;
+  display: grid;
+  place-items: center;
+}
+
+.gift__media.is-placeholder::before {
+  content: attr(data-label);
+  font-family: var(--font);
+  font-size: 16px;
   font-weight: 600;
-  color: var(--text);
+  color: var(--text-2);
 }
 
 .gift__foot {
@@ -609,6 +618,7 @@ section[id] {
   justify-content: space-between;
   gap: 12px 16px;
   width: 100%;
+  margin-top: auto;
 }
 
 .pill {
@@ -628,36 +638,24 @@ section[id] {
   flex-shrink: 0;
 }
 
-.link {
+/* ===== CTA-ссылка ===== */
+.cta-link {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
   font-size: 15px;
   font-weight: 700;
+  line-height: 1.2;
   color: var(--accent);
   transition: color .2s ease, gap .2s ease;
 }
 
-.link:hover {
+.cta-link:hover {
   color: var(--accent-soft);
-  gap: 8px;
+  gap: 10px;
 }
 
-/* ===== Дополнительные кнопки и плашки ===== */
-.btn--white {
-  background: var(--bg);
-  color: var(--text);
-}
-
-.btn--white:hover {
-  background: #000000;
-}
-
-.pill--white {
-  background: var(--bg);
-}
-
-/* ===== Trade-in (инфо-блок) ===== */
+/* ===== Trade-in ===== */
 .tradein {
   display: flex;
   align-items: center;
@@ -692,16 +690,7 @@ section[id] {
   font-size: 16px;
 }
 
-.tradein__tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 24px 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.tradein .btn {
+.tradein__cta {
   flex-shrink: 0;
 }
 
@@ -754,16 +743,6 @@ section[id] {
   padding: 40px;
 }
 
-.contact__icon {
-  display: grid;
-  place-items: center;
-  width: 56px;
-  height: 56px;
-  border-radius: 18px;
-  background: var(--accent-bg);
-  color: var(--accent);
-}
-
 .contact__title {
   font-size: clamp(24px, 2.6vw, 32px);
   font-weight: 800;
@@ -780,16 +759,12 @@ section[id] {
   margin-top: auto;
 }
 
-/* Выделенный розовый блок с телефоном */
-.contact--call {
-  background: var(--accent-muted);
-  border-color: transparent;
-  color: var(--on-accent);
-}
-
-.contact__label {
-  font-size: 15px;
-  font-weight: 600;
+.contact__cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
 }
 
 .contact__phone {
@@ -804,26 +779,6 @@ section[id] {
 .contact__phone:hover {
   color: var(--accent-soft);
   text-decoration-color: var(--accent-soft);
-}
-
-.contact__address {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 600;
-}
-
-.contact__address svg {
-  flex-shrink: 0;
-}
-
-.contact__address a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.contact--call :focus-visible {
-  outline-color: var(--on-accent);
 }
 
 /* ===== Подвал ===== */
@@ -844,7 +799,8 @@ section[id] {
 
 .footer__nav {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 8px 20px;
 }
 
 .footer__nav a {
@@ -894,10 +850,17 @@ section[id] {
   background: linear-gradient(160deg, var(--accent-bg), var(--card));
 }
 
-.slider__slide img {
+.slider__slide img,
+.slider__slide .ph {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.ph {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .slider__btn {
@@ -908,6 +871,9 @@ section[id] {
   width: 44px;
   height: 44px;
   padding: 0;
+  border: 0;
+  -webkit-appearance: none;
+  appearance: none;
   border-radius: 50%;
   background: rgba(13, 12, 14, .55);
   -webkit-backdrop-filter: blur(8px);
@@ -959,7 +925,6 @@ section[id] {
   transition: width .25s ease, background-color .25s ease;
 }
 
-/* Увеличенная область нажатия для пальца */
 .slider__dot::before {
   content: "";
   position: absolute;
@@ -1013,7 +978,7 @@ section[id] {
   color: var(--text-2);
 }
 
-/* ===== Декоративные iPhone по бокам ===== */
+/* ===== Декоративные iPhone ===== */
 .side {
   --g: calc((100vw - var(--container)) / 2);
   --w: clamp(168px, calc(var(--g) - 40px), 300px);
@@ -1040,12 +1005,10 @@ section[id] {
   filter: drop-shadow(0 30px 50px rgba(0, 0, 0, .55));
 }
 
-/* Наведение работает только на корпусе телефона, а не на прозрачных углах */
 .side .hit {
   pointer-events: auto;
 }
 
-/* Левый телефон: «Для неё» меняется на «Купи ей айфон» */
 .swap {
   transition: opacity .35s ease;
 }
@@ -1067,7 +1030,6 @@ section[id] {
   opacity: 1;
 }
 
-/* Правый телефон: диагональный узор из текста на всей крышке */
 .stamp {
   opacity: 0;
   transition: opacity .45s ease;
@@ -1113,10 +1075,6 @@ section[id] {
 
   .header__nav {
     gap: 16px;
-  }
-
-  .header__address span {
-    display: none;
   }
 }
 
@@ -1186,14 +1144,6 @@ section[id] {
     font-size: 18px;
   }
 
-  .header__address {
-    width: 40px;
-    height: 40px;
-    justify-content: center;
-    border-radius: 50%;
-    background: var(--accent-bg);
-  }
-
   .hero {
     padding: calc(var(--header-h) + 14px) 0 32px;
   }
@@ -1209,12 +1159,19 @@ section[id] {
 
   .hero__actions {
     flex-direction: column;
+    align-items: stretch;
     width: 100%;
   }
 
-  .hero__actions .btn {
+  .hero__cta,
+  .tradein__cta {
     width: 100%;
     white-space: normal;
+  }
+
+  .hero__socials {
+    margin-left: 0;
+    justify-content: center;
   }
 
   .hero__photo {
@@ -1261,9 +1218,8 @@ section[id] {
   }
 
   .gift {
-    min-height: 0;
-    padding: 24px 22px;
-    gap: 20px;
+    padding: 22px;
+    gap: 16px;
   }
 
   .gift__foot {
@@ -1275,11 +1231,6 @@ section[id] {
     padding: 32px 22px;
   }
 
-  .tradein .btn {
-    width: 100%;
-    white-space: normal;
-  }
-
   .service-card,
   .contact {
     min-height: 0;
@@ -1288,6 +1239,20 @@ section[id] {
 
   .contact__btn {
     width: 100%;
+  }
+
+  .contact__cta {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact__cta .btn {
+    width: 100%;
+  }
+
+  .contact__cta .socials {
+    justify-content: center;
   }
 
   .footer__inner {
@@ -1320,13 +1285,13 @@ section[id] {
   }
 
   .btn,
-  .link,
-  .contact__phone {
+  .contact__phone,
+  .cta-link {
     transition: none;
   }
 }
 
-/* ===== Значки соцсетей вместо кнопок «… в Telegram» ===== */
+/* ===== Значки соцсетей ===== */
 .socials {
   display: flex;
   align-items: center;
@@ -1367,7 +1332,6 @@ section[id] {
   height: 18px;
 }
 
-/* На цветной карточке Trade-in значки темнее фона блока */
 .tradein .social {
   background: var(--bg);
 }
@@ -1376,31 +1340,9 @@ section[id] {
   flex-shrink: 0;
 }
 
-/* ===== Контакты: блок «Приходите в наш магазин» ===== */
-.contact__place {
-  max-width: 18ch;
-  font-size: clamp(24px, 2.8vw, 34px);
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 6px;
-  transition: text-decoration-color .2s ease;
-}
-
-.contact__place:hover {
-  text-decoration-color: var(--on-accent);
-}
-
-.contact__phonerow {
-  font-size: 16px;
-  font-weight: 600;
-}
-
-/* ===== Отзывы: карусель фото-карточек ===== */
+/* ===== Отзывы: карусель ===== */
 .slider--cards {
-  --pv: 4; /* сколько карточек видно сразу */
+  --pv: 4;
   overflow: visible;
 }
 
@@ -1420,8 +1362,8 @@ section[id] {
   overflow: hidden;
 }
 
-/* Скриншоты с текстом лучше не обрезать: замените cover на contain */
-.slider--cards .slider__slide img {
+.slider--cards .slider__slide img,
+.slider--cards .slider__slide .ph {
   object-fit: cover;
 }
 
@@ -1457,13 +1399,12 @@ section[id] {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .social,
-  .contact__place {
+  .social {
     transition: none;
   }
 }
 
-/* ===== «О нас»: подсвечиваются первый экран и раздел вместе с карточками ===== */
+/* ===== «О нас»: подсветка карточек ===== */
 .hero.section--highlight .card,
 .hero.section--highlight .mini,
 #about.section--highlight .card,
@@ -1479,7 +1420,7 @@ section[id] {
   }
 }
 
-/* ===== Подсветка шапки вместе с выбранным разделом ===== */
+/* ===== Подсветка шапки ===== */
 .header--highlight {
   animation: header-glow 1.35s ease-out;
 }
@@ -1491,30 +1432,7 @@ section[id] {
   }
 }
 
-/* В подвале пункты переносятся на новую строку, а не вылезают за экран */
-.footer__nav {
-  flex-wrap: wrap;
-  gap: 8px 20px;
-}
-
-/* Шапка: с пунктами меню */
-@media (min-width: 1061px) and (max-width: 1300px) {
-  .header__address span {
-    display: none;
-  }
-
-  .header__nav {
-    gap: 18px;
-  }
-}
-
-@media (max-width: 860px) {
-  .header__nav {
-    display: none;
-  }
-}
-
-/* ===== «О нас»: рейтинг на две графы ===== */
+/* ===== «О нас»: рейтинг ===== */
 .fact--wide {
   grid-column: 1 / -1;
   display: flex;
@@ -1527,7 +1445,7 @@ section[id] {
   margin-top: 0;
 }
 
-/* ===== «Отзывы»: ссылка на Instagram рядом с заголовком ===== */
+/* ===== «Отзывы»: ссылка рядом с заголовком ===== */
 .section__head--row {
   display: flex;
   flex-wrap: wrap;
@@ -1590,13 +1508,11 @@ section[id] {
    АДАПТАЦИЯ ПОД ТЕЛЕФОНЫ И ПЛАНШЕТЫ
    ===================================================================== */
 
-/* ===== Общее для iOS и Android ===== */
 html,
 body {
-  overflow-x: clip; /* страница не «ездит» вбок, а шапка не уплывает */
+  overflow-x: clip;
 }
 
-/* Вырез iPhone в горизонтальной ориентации (viewport-fit=cover) */
 body {
   padding-left: env(safe-area-inset-left);
   padding-right: env(safe-area-inset-right);
@@ -1613,14 +1529,25 @@ button {
   touch-action: manipulation;
 }
 
-/* ===== Шапка: логотип не вылезает за её границы на небольших экранах ===== */
+/* ===== Шапка: логотип ===== */
 .logo {
   flex: 0 1 auto;
   min-width: 0;
 }
 
 .logo img {
-  min-width: 0; /* Safari: картинка в flex-контейнере должна уметь сжиматься */
+  min-width: 0;
+}
+
+.logo__fallback {
+  display: inline-flex;
+  align-items: center;
+  height: 100%;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  white-space: nowrap;
 }
 
 .header__actions {
@@ -1633,10 +1560,9 @@ button {
   }
 }
 
-/* Логотип не наезжает на центральное меню (уменьшается, если слишком широкий) */
 @media (min-width: 861px) {
   .logo {
-    max-width: calc(50% - 250px);
+    max-width: calc(50% - 280px);
   }
 }
 
@@ -1648,11 +1574,11 @@ button {
 
 @media (max-width: 600px) {
   :root {
-    --logo-h: 64px; /* подберите под свой логотип: высота картинки вместе с прозрачными полями */
+    --logo-h: 64px;
   }
 }
 
-/* ===== Шапка: «адрес» превращается в круглую иконку, когда текст скрыт ===== */
+/* ===== Шапка: адрес-иконка ===== */
 .header__address svg {
   display: none;
 }
@@ -1663,8 +1589,8 @@ button {
   }
 
   .header__address {
-    width: 36px;
-    height: 36px;
+    width: 40px;
+    height: 40px;
     padding: 0;
     justify-content: center;
     border-radius: 50%;
@@ -1677,6 +1603,10 @@ button {
     display: block;
   }
 
+  .header__address span {
+    display: none;
+  }
+
   .header__address:hover {
     background: var(--accent);
     color: var(--on-accent);
@@ -1684,7 +1614,7 @@ button {
   }
 }
 
-/* ===== Телефоны: подсказка при нажатии (на смартфоне нет наведения) ===== */
+/* ===== Телефоны: тап ===== */
 .side--left.is-active .swap--a {
   opacity: 0;
 }
@@ -1697,18 +1627,18 @@ button {
   opacity: 1;
 }
 
-/* ===== Телефоны: полоса под первым экраном на планшетах и смартфонах ===== */
+/* ===== Телефоны: полоса ===== */
 .phones {
   display: none;
 }
 
 @media (min-width: 1600px) {
   .phones {
-    display: contents; /* как раньше: телефоны закреплены по бокам страницы */
+    display: contents;
   }
 }
 
-@media (max-width: 1099px) {
+@media (max-width: 1599px) {
   .phones {
     --w: clamp(150px, 40vw, 220px);
     position: relative;
@@ -1732,6 +1662,7 @@ button {
   }
 
   .phones .side {
+    --w: clamp(150px, 40vw, 220px);
     display: block;
     position: relative;
     top: auto;
@@ -1747,7 +1678,6 @@ button {
     display: none;
   }
 
-  /* облегчённая тень: на мобильных процессорах большая тень тормозит */
   .phones .side svg {
     filter: drop-shadow(0 14px 20px rgba(0, 0, 0, .5));
   }
