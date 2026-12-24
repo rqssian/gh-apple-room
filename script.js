@@ -2,7 +2,9 @@
 (function () {
   'use strict';
 
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function prefersReducedMotion() {
+    return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
 
   function initSlider(slider) {
     var track = slider.querySelector('.slider__track');
@@ -18,18 +20,20 @@
     var positions = total;
     var step = 1;
     var dots = [];
-    var animating = false; // идёт плавный переход после клика по стрелке/точке
+    var animating = false;
     var timer = null;
 
-    // Размеры: шаг прокрутки и количество доступных положений
-    // (если на экране видно несколько карточек, последние положения недоступны)
     function measure() {
       var slideWidth = slides[0].offsetWidth;
       step = total > 1 ? slides[1].offsetLeft - slides[0].offsetLeft : track.clientWidth;
       if (step < 1) step = slideWidth || 1;
       var gap = step - slideWidth;
       var visible = Math.max(1, Math.floor((track.clientWidth + gap + 1) / step));
-      positions = Math.max(1, total - visible + 1);
+      var maxPositions = Math.max(1, total - visible + 1);
+      var maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+      var scrollReachable = Math.max(1, Math.floor(maxScroll / step) + 1);
+      positions = Math.max(1, Math.min(maxPositions, scrollReachable));
+      if (current >= positions) current = positions - 1;
     }
 
     function setActive(index) {
@@ -59,18 +63,16 @@
       setActive(Math.min(current, positions - 1));
     }
 
-    // Переход к слайду (по кругу)
     function goTo(index, instant) {
       index = (index + positions) % positions;
       animating = !instant;
       setActive(index);
       track.scrollTo({
         left: slides[index].offsetLeft - slides[0].offsetLeft,
-        behavior: instant || reduceMotion ? 'instant' : 'smooth'
+        behavior: instant || prefersReducedMotion() ? 'auto' : 'smooth'
       });
     }
 
-    // Определяем активное положение при свайпе или прокрутке
     function syncFromScroll() {
       var index = Math.round(track.scrollLeft / step);
       index = Math.max(0, Math.min(positions - 1, index));
@@ -90,7 +92,6 @@
     if (prevBtn) prevBtn.addEventListener('click', function () { goTo(current - 1); });
     if (nextBtn) nextBtn.addEventListener('click', function () { goTo(current + 1); });
 
-    // Стрелки на клавиатуре, когда слайдер в фокусе
     track.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowLeft') {
         e.preventDefault();
@@ -101,7 +102,6 @@
       }
     });
 
-    // При изменении размера пересчитываем положения и остаёмся на текущем слайде
     window.addEventListener('resize', function () {
       var before = positions;
       measure();
@@ -109,7 +109,6 @@
       goTo(Math.min(current, positions - 1), true);
     });
 
-    // Размеры известны только после загрузки стилей и картинок
     measure();
     buildDots();
     window.addEventListener('load', function () {
@@ -123,7 +122,7 @@
   for (var s = 0; s < sliders.length; s++) initSlider(sliders[s]);
 })();
 
-/* Подсветка выбранного раздела при клике по ссылкам в шапке и подвале */
+/* Подсветка выбранного раздела */
 (function () {
   'use strict';
 
@@ -131,15 +130,19 @@
   if (!navLinks.length) return;
 
   var header = document.querySelector('.header');
+  var HIGHLIGHT_MS = 1500;
 
-  // Перезапуск CSS-анимации подсветки на элементе
   function flash(el, className) {
     el.classList.remove(className);
     void el.offsetWidth;
     el.classList.add(className);
+    var key = '_flash_' + className;
+    clearTimeout(el[key]);
+    el[key] = setTimeout(function () {
+      el.classList.remove(className);
+    }, HIGHLIGHT_MS);
   }
 
-  // targets — что подсветить, withHeader — подсвечивать ли ещё и шапку
   function highlight(targets, withHeader) {
     document.querySelectorAll('.section--highlight').forEach(function (el) {
       el.classList.remove('section--highlight');
@@ -157,18 +160,11 @@
     }
   }
 
-  if (header) {
-    header.addEventListener('animationend', function (e) {
-      if (e.animationName === 'header-glow') header.classList.remove('header--highlight');
-    });
-  }
-
   navLinks.forEach(function (link) {
     link.addEventListener('click', function (e) {
       var href = link.getAttribute('href');
       if (!href || href.length < 2) return;
 
-      // «О нас»: открываем самый верх сайта и подсвечиваем первый экран вместе с разделом (без шапки)
       if (href === '#about') {
         e.preventDefault();
         var hero = document.querySelector('.hero');
@@ -197,7 +193,7 @@
   });
 })();
 
-/* Анимация входа (прелоадер с неоновой надписью и сердцем) */
+/* Прелоадер: сокращён до 600 мс */
 (function () {
   'use strict';
 
@@ -216,7 +212,8 @@
     }, 750);
   }
 
-  var minDelay = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 250 : 1750;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var minDelay = reduce ? 250 : 600;
   var startTime = Date.now();
 
   function scheduleHide() {
@@ -233,7 +230,7 @@
   }
 })();
 
-/* Телефоны по бокам / под первым экраном: на сенсорных экранах нажатие заменяет наведение */
+/* Телефоны: тап на сенсорных экранах */
 (function () {
   'use strict';
 
